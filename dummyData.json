@@ -1,0 +1,62 @@
+{
+    "meta": {
+        "count": 1054,
+        "perPage": 50,
+        "query": {
+            "sortBy": "published_at",
+            "sortDirection": "desc"
+        }
+    },
+    "results": [
+        {
+            "id": "413faa",
+            "manufacturerIcon": "/assets/manufacturers/small/mercedes-benz-e77b2c8ebc765c6efef479ecc989fa49ba959a9a19a44f8687fc88ae0cc0d2e4.png",
+            "manufacturerAndModel": "Mercedes-Benz E-Class",
+            "manufacturedFrom": "Aug 2023",
+            "manufacturedTo": "onwards",
+            "onSaleFrom": "Jan 2024",
+            "onSaleTo": "onwards",
+            "variants": "All variants exc. AMG (see ANCAP Technical Report)",
+            "ratingYear": "2024",
+            "safetyRatingImagePath": "/assets/logos/ratings/star-rating-logo-5-2024-c6164fac702658394851ade2462c3593ebea4131b5f9c00875bcc1784ca49bc0.png",
+            "energySources": "Petrol / diesel",
+            "isConventionalOnly": true,
+            "isCurrentModel": true,
+            "supersededModelCount": 5,
+            "tags": [
+                "category.older_driver",
+                "category.city_driver",
+                "category.fleet_manager",
+                "category.employer",
+                "category.luxury",
+                "body_type.sedan",
+                "price.over_65000",
+                "seats.5_seater"
+            ],
+            "imageUrl": "//s3.amazonaws.com/cdn.ancap.com.au/app/public/assets/85d6fb95a28c19661a079025f56817aa05bf290b/large.png?1755046437",
+            "fittedWith": {
+                "autonomousEmergencyBraking": "standard",
+                "laneSupportSystem": "standard"
+            },
+            "links": {
+                "self": {
+                    "method": "GET",
+                    "url": "https://api.ancap.com.au/v1/safety-ratings/413faa"
+                },
+                "view": {
+                    "method": "GET",
+                    "url": "https://www.ancap.com.au/safety-ratings/413faa"
+                },
+                "manufacturerAndModel": {
+                    "method": "GET",
+                    "url": "https://www.ancap.com.au/safety-ratings/mercedes-benz/e-class"
+                }
+            },
+            "adultOccupantProtection": "92%",
+            "childOccupantProtection": "91%",
+            "pedestrianProtection": "84%",
+            "safetyAssist": "88%",
+            "safetyRating": 5
+        }
+    ]
+}
